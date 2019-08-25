@@ -7,6 +7,7 @@ Reverse GoL engine
 Fractal engine  
 World editor  
 Map generator  
-[Sipiasibasian language](Host-language) and host worldbuilding  
+In-universe context/backstory
+[Sipiasibasian language](Host-language) and [host worldbuilding](Host-worldbuilding)  
 Audio  
 Level gameplay  
