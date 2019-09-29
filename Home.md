@@ -1,6 +1,6 @@
 Welcome to the blooDot wiki!
 
-[Aliens](Aliens)                                 [Bosses](Bosses)
+<pre>[Aliens](Aliens)                                 [Bosses](Bosses)</pre>  
 [Gartenwelt](Gartenwelt)  
 [ArtkischeSchneewelt](ArktischeSchneewelt)  
 [AntarktischeEiswelt](AntarktischeEiswelt)  
