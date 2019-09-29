@@ -1,6 +1,6 @@
 Welcome to the blooDot wiki!
 
-`[Aliens](Aliens)                                 [Bosses](Bosses)`
+[Aliens](Aliens)
 [Gartenwelt](Gartenwelt)  
 [ArtkischeSchneewelt](ArktischeSchneewelt)  
 [AntarktischeEiswelt](AntarktischeEiswelt)  
@@ -11,6 +11,8 @@ Welcome to the blooDot wiki!
 [Hoehle](Hoehle)  
 [LavaMagma](LavaMagma)  
 [Blackhole](Blackhole)  
+  
+[Bosses](Bosses)  
 
 Milestones:
 
