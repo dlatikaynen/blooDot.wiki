@@ -1,0 +1,3 @@
+Aliens haben eine laserpistole und können beißen. Wenn man sie anschaut dann werden sie aggressiv und greifen dich an.
+Auf dieser Welt gibt es hohes Gras, keine Bäume und riesen Pflanzen. Sie heißen Mazak. Die ALiens nutzen die Pflanzen als Nahrungsmittel. Die Aliens bauen sich Häuser aus einem besonderen Stein. Dieser ist sehr hart und wiederstandsfähig.
+Sie nehmen Tiere von anderen Planteten auf ihren um einen Wettbewerb zu veranstalten. Das beste Tier gewinnt. Doch keines der Tiere weiß, dass die Gewinner eingesperrt werden und versklavt werden. Ein Tier-du, schaffst es zu entkommen und begiebst dich auf die Reise zum schwarzen Loch-Dein Weg nachhause
