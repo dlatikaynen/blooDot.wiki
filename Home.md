@@ -19,7 +19,7 @@ Milestones:
 Start Screen, Menu and UI  
 Reverse GoL engine  
 Fractal engine  
-[Worldeditor](World editor)  
+[World editor](Worldeditor)  
 Map generator  
 In-universe context/[backstory](Backstory)  
 [Sipiasibasian language](Host-language) and [host worldbuilding](Host-worldbuilding)  
