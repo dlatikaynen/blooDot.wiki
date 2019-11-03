@@ -1,1 +1,3 @@
+![](https://raw.githubusercontent.com/dlatikaynen/blooDot/master/Game/Blocks/GrassBlocks/High%20grass.png)  
+  
 Die Gartenwelt besteht aus verschiedenen Heckenlabyrinthen und Fallen aus Brennesseln. Es gibt giftige Ameisen die sich bei Gefahr versammeln und dich angreifen. Man kann auf dieser Welt seine eigenen Felder pflanzen, doch es gibt Schädlinge die versuchen dein ganzes Feld zu befallen und es aufzufressen. Versuche dein Feld mit Insektenspray anzusprühen um dies zu verhindern. Wie in jeder Welt gibt es Alienscouts. Diese verstecken sich hinter Büschen und greifen im Richtigen Moment an. 
