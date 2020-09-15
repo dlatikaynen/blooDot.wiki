@@ -6,6 +6,7 @@ Liste aller Bosses
 [Ice King](BossAntarktischeEiswelt)  
 [Anacondar](BossDschungel)  
 [Scorpius](BossWueste)  
+[Flame Spirit](BossFlameSpirit)  
 [Wind Blower](BossLuftwelt)  
 [Big Croc](BossSumpf)  
 [Bad Bat](BossHoehle)  
